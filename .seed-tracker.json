@@ -64,7 +64,7 @@
         "java"
       ],
       "folderPath": "Problems/Level-1/General/Q0.3-print-percent-symbols",
-      "lastSolvedAt": "2026-12-16T17:40:59.770Z"
+      "lastSolvedAt": "2026-12-16T17:51:59.645Z"
     },
     "Q0.5": {
       "questionId": "Q0.5",
@@ -120,5 +120,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T17:51:53.720Z"
+  "lastSynced": "2026-12-16T17:51:59.645Z"
 }
