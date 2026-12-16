@@ -117,8 +117,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.12-product-of-two-integers",
       "lastSolvedAt": "2026-12-16T17:52:20.144Z"
+    },
+    "Q0.13": {
+      "questionId": "Q0.13",
+      "title": "Area of a Circle",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.13-area-of-a-circle",
+      "lastSolvedAt": "2026-12-16T17:52:26.526Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T17:52:20.144Z"
+  "lastSynced": "2026-12-16T17:52:26.526Z"
 }
