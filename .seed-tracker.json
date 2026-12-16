@@ -91,8 +91,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.7-print-float-with-3-decimals",
       "lastSolvedAt": "2026-12-16T17:41:13.784Z"
+    },
+    "Q0.11": {
+      "questionId": "Q0.11",
+      "title": "Sum of Two Integers",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.11-sum-of-two-integers",
+      "lastSolvedAt": "2026-12-16T17:41:23.370Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T17:41:13.784Z"
+  "lastSynced": "2026-12-16T17:41:23.370Z"
 }
