@@ -143,8 +143,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
       "lastSolvedAt": "2026-12-16T17:52:31.671Z"
+    },
+    "Q0.32": {
+      "questionId": "Q0.32",
+      "title": "Odd or Even Parity Check",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.32-odd-or-even-parity-check",
+      "lastSolvedAt": "2026-12-18T17:59:56.865Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T17:52:37.043Z"
+  "lastSynced": "2026-12-18T17:59:56.865Z"
 }
